@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Tambah data Pinjaman</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="title">Perpustakaan MAKMUR SEJAHTERA JAYA </h1>
+
+    <form method="post" class="form">
+
+        <label>idpeminjam:</label>
+
+        <input type="text" name="idpeminjam" required>
+
+        <label>tanggal:</label>
+
+        <input type="text" name="tanggal" required>
+
+        <div class="form-action">
+
+        <button type="submit" class="btn primary">Simpan</button>
+
+        <a href="{{ url_for('index') }}"><button type="button" class="btn">Kembali</button></a>
+
+    </div>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
